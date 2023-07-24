@@ -23,8 +23,8 @@ timeline
           Step 3) <br> Open a Pull Request 
                            : 3.1) Click on the Pull requests tab in your repository.
                            : 3.2) Click New pull request
-                           : 3.3) In the base: dropdown, make sure **main** is selceted
-                           : 3.4) Select the comapare: dropdown, and click on the branch you made. 
+                           : 3.3) In the base dropdown, make sure **main** is selected
+                           : 3.4) Select the compare dropdown, and click on the branch you made. 
                            : 3.5) Click 'Create pull request'
                            : 3.6) Enter a title for your pull request
                            : 3.7) Click create pull request 
