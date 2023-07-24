@@ -21,10 +21,16 @@ timeline
                            : 2.6) Enter a short commit message describing your addition. For example you could say " Added aboutme file".
                            : 2.7) Click "Commit new file"
           Step 3) <br> Open a Pull Request 
-                           : 1. Click on the Pull requests tab in your repository.
-                           : 2. Click New pull request
+                           : 3.1) Click on the Pull requests tab in your repository.
+                           : 3.2) Click New pull request
+                           : 3.3) In the base: dropdown, make sure **main** is selceted
+                           : 3.4) Select the comapare: dropdown, and click on the branch you made. 
+                           : 3.5) Click 'Create pull request'
+                           : 3.6) Enter a title for your pull request
+                           : 3.7) Click create pull request 
           Step 4) <br> Merge your pull request 
-                           : 1.
-                           : 2. 
-                           : 3.
+                           : 4.1) Review the changes made in the pull request you are viewing
+                           : 4.2) Click 'Merge pull request' 
+                           : 4.3) Click 'Confirm merge'
+                           : 4.4) Once your branch has been merged, you don't need it anymore. To delete this branch, click Delete branch.
 ```
