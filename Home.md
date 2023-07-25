@@ -8,9 +8,14 @@ First, head over to the [[What is a Repository?]] page and get an idea of what t
 Let's do that now before moving on... 
  - - - - - - - - - - - - - - - - -  - -  - - - - - - - 
 ## What we will do today:
-Next, check out the [[Overview]] for a "Too Long; Didn't Read" outline of the step-by-step instructions in the README file for the course. The Overview will also be more specific to what our group will be doing since this course was originally designed for individuals to complete on their own and we will be working as a group. (You may want to keep this up in a separate tab to reference while completing the course material)
+Next, check out the [[Overview]] for a visual outline of material we will be covering. The Overview will also be more specific to what our group will be doing since this course was originally designed by GitHub for individuals to complete on their own and we will be working together to make additions to the same repository. Think of 
 
-Once you have had time to run through the game plan, go ahead and head back to the main contents of this Skills course by clicking the ```<>Code``` tab at the top of this web page and start following the Instructions. 
+>P.S. You may want to keep this wiki and the overview up in a separate tab to reference while completing the course material.
+
+Now that you have had time to run through the game plan, go ahead and head back to the main contents of this Skills course by clicking the ```<>Code``` tab at the top of this web page and start following the step-by-step Instructions you see listed there. 
+
+**Also don't forget if you run into an ```Issue``` or have a question, try opening an issue describing what you would like to talk about. This is good practice!**
+
 
 
 Good Luck! :) 
