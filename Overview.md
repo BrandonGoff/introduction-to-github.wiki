@@ -3,8 +3,8 @@
 timeline
         title Intro to GitHub
         section Getting Started
-            SETUP : Make a GitHub Account
-                 : Make a new repository
+            SETUP : Read the information in the wiki
+                  : Make a GitHub Account
         section Activity Walkthrough <br> GitHub Skills, Intro to GitHub
           Step 1) <br> Make Your Branch 
                            : 1.1) Open a new browser tab, and navigate to this same repository. Then, work on the steps in your second tab while you read the instructions in this tab.
