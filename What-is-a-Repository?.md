@@ -13,4 +13,4 @@ A GitHub Repository (Which is different from a Git repository) is a space in the
 ### Basic Repo Features:
 Now that we have an idea of what a repo is, if you want to see what is inside of a repository you can click the ```<> Code``` tab while viewing any part of the contents of that repo. Right now we are in the ```Wiki``` tab where there usually is important information for the users of the repo. If you run into any problems go to the ```Issues``` tab and make a post (called opening an issue) for others to comment on and try to help! The last tab we will use today will be the ```Pull Requests``` tab, but that will be explained later in the material. 
 
-## Once you are done reading this head back to the [[Home]] page. 
+## 🌟 Once you are done reading this head back to the [[Home]] page. 🌟 
