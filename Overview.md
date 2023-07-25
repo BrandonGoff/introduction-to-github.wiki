@@ -8,7 +8,7 @@ timeline
         section Activity Walkthrough <br> GitHub Skills, Intro to GitHub
           Step 1) <br> Make Your Branch 
                            : 1.1) Open a new browser tab, and navigate to this same repository. Then, work on the steps in your second tab while you read the instructions in this tab.
-                           : 1.2) Navigate to the Code tab.
+                           : 1.2) Navigate to the Code section of this repository.
                            : 1.3) Click on the main branch drop-down. 
                            : 1.4) In the field, enter a name for your branch. Your branch's name should be your first name so we know who's branch it is. 
                            : 1.5) Click "Create branch" to create your branch.
