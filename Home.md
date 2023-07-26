@@ -8,7 +8,7 @@ First, head over to the [[What is a Repository?]] page and get an idea of what t
 Let's do that now before moving on... 
  - - - - - - - - - - - - - - - - -  - -  - - - - - - - 
 ## What we will do today:
-Next, check out the [[Overview]] for a visual outline of material we will be covering. The Overview will also be more specific to what our group will be doing since this course was originally designed by GitHub for individuals to complete on their own and we will be working together to make additions to the same repository. Think of 
+Next, check out the [[Overview]] for a visual outline of material we will be covering. The Overview will also be more specific to what our group will be doing since this course was originally designed by GitHub for individuals to complete on their own and we will be working together to make additions to the same repository.
 
 >P.S. You may want to keep this wiki and the overview up in a separate tab to reference while completing the course material.
 
