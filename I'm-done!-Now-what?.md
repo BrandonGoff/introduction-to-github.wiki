@@ -8,5 +8,4 @@ If you enjoyed my take on this course and are looking for more, I recommend lear
 
 My take on the GitHub Skills "Communicating using markdown" course is available [HERE](https://github.com/BrandonGoff/communicate-using-markdown/wiki). 
 
-Happy Coding!
-
+_Creativity is intellegence having fun.  - Albert Einstein_
