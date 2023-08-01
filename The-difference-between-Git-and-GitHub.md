@@ -10,7 +10,7 @@ For example, before we could download whatever game we wanted from the internet 
 
 Using git, you can create a space (sort of like making a new memory card and plugging it in, or creating a virtual flash drive to store your project on) on your computer specific to each project you are working on. We call this Initializing a new Git repository. 
 
-When using git you work on files, add them to a queue, then "commit" your changes to your Git repository. This is similar to "saving our game". The picture below explains visually what is happening behind the scenes when doing this. 
+When using git you work on files, we add them to a queue, then "commit" changes to a Git repository. This is similar to "saving our game". The picture below explains visually what is happening behind the scenes when doing this. 
 
 ![image](https://github.com/BrandonGoff/introduction-to-github/assets/123105929/ab3f5768-1b52-4f91-8ceb-ba5acd2c794f)
 
