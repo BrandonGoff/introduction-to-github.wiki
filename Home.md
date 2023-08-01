@@ -2,10 +2,15 @@
 
 GitHub can be a difficult to understand place if you are new to coding and the world attached to it. Even some of the Tutorials and "Intro" material can be difficult to use effectively without first understanding what this website is and how its features work together to create an environment for development and creativity.
 
-(If you are already a bit familiar with GitHub and are here for review, try refreshing your knowledge on [[The difference between Git and GitHub]].)
+
 
 ## Getting Started:
-First, head over to the [[What is a Repository?]] page and get an idea of what this website is and what all those tabs at the top of this webpage mean. This is going to be important for understanding how to navigate the site during this course.
+
+First, let's understand what is [[The difference between Git and GitHub]]?
+
+Follow the link above before continuing...
+
+Next, head over to the [[What is a Repository?]] page and get an idea of what this website is and what all those tabs at the top of this webpage mean. This is going to be important for understanding how to navigate the site during this course.
 
 Let's do that now before moving on... 
 
