@@ -30,7 +30,7 @@ I've included some visual aids below to help you understand what is happening be
 ![image](https://github.com/BrandonGoff/introduction-to-github/assets/123105929/ceb094ef-2f6a-4010-9fca-ece8f4946d34)
 
 
-There is quite a bit more to understand about both Git and GitHub, but this course is just serving as an introduction of the basic functions to help you understand the basics you can build on later. (If you are interested in learning more about how we can use Git and GitHub together let me know by opening an issue and describing what you would like to learn more about! With enough interest we may be able to dive deeper into these topics in a future session.)
+There is quite a bit more to understand about both Git and GitHub, but this course is just serving as an introduction of the basic functions for you to build on later. (If you are interested in learning more about how we can use Git and GitHub together let me know by opening an issue and describing what you would like to learn more about! With enough interest we may be able to dive deeper into these topics in a future session.)
 
 For now, open [this video](https://www.youtube.com/watch?v=w3jLJU7DT5E) in another tab (this can also be found in the README file on the ```<>Code``` tab of this repository) that will help explain why we want to use GitHub and how it can help us achieve our full potential! 
 
