@@ -21,7 +21,9 @@ When using git you work on files, add them to a queue, then "commit" your change
 
 ## What is GitHub?
 
-GitHub is a website designed to be used with Git on your computer. There is quite a bit more to understand about both Git and GitHub, but this course is just serving as an introduction of the basic functions to help you understand the basics you can build on later. (If you are interested in learning more about how we can use Git and GitHub together let me know by opening an issue and describing what you would like to learn more about! With enough interest we may be able to dive deeper into these topics in a future session.)
+GitHub is a website designed to be used with Git on your computer. There are many similarities between the two so it is important to understand the differences. Everything done in Git we have covered so far happens locally on your machine. GitHub does many of the same things, i.e. making files, changing them, and committing them to a repository to save your changes. But also allows you to make a copy of someone else's work, make changes and save them to your copy, then _pull_ those changes into the original work to be shared with everyone! That is what we will be focusing on today. 
+
+There is quite a bit more to understand about both Git and GitHub, but this course is just serving as an introduction of the basic functions to help you understand the basics you can build on later. (If you are interested in learning more about how we can use Git and GitHub together let me know by opening an issue and describing what you would like to learn more about! With enough interest we may be able to dive deeper into these topics in a future session.)
 
 For now, open [this video](https://www.youtube.com/watch?v=w3jLJU7DT5E) in another tab (this can also be found in the README file on the ```<>Code``` tab of this repository) that will help explain why we want to use GitHub and how it can help us achieve our full potential! 
 
