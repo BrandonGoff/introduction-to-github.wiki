@@ -5,6 +5,7 @@ timeline
         section Getting Started
             SETUP : Read the information in the wiki
                   : Make a GitHub Account
+                  : Click the green 'Use this template' button and select 'Create new repository'
         section Activity Walkthrough <br> GitHub Skills, Intro to GitHub
           Step 1) <br> Make Your Branch 
                            : 1.1) Open a new browser tab, and navigate to this same repository. Then, work on the steps in your second tab while you read the instructions in this tab.
